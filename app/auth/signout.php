@@ -10,7 +10,7 @@ $_SESSION = [];
 
 session_destroy();
 
-header("Location: /canteen_system/index.php");
+header("Location: /canteen-system/index.php");
 exit;
 
 ?>

@@ -9,7 +9,7 @@ require_once __DIR__ . '/../functions/sessions.php';
 require_once __DIR__ . '/../functions/canteen.php';
 
 // Application URL
-define('BASE_URL', 'http://localhost/canteen_system');
+define('BASE_URL', 'http://localhost/canteen-system');
 
 // Database configuration
 define('DB_HOST', 'localhost');
