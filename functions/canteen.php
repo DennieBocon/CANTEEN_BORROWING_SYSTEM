@@ -1,9 +1,6 @@
 <?php
 
-// CANTEEN MONEY BORROWING SYSTEM - helper functions
-// Rule: a student cannot borrow again while an old loan is still Unpaid.
-
-// Does this student still have an unpaid loan?
+// CANTEEN MONEY BORROWING SYSTEM
 function studentHasUnpaidLoan($pdo, $student_id) {
     $stmt = $pdo->prepare("
         SELECT COUNT(*)
