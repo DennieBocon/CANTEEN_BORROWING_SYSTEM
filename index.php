@@ -3,8 +3,6 @@
 require_once __DIR__ . '/config/config.php';
 
 
-// Ensure session_start() is called in config.php or sessions.php
-
 if (isset($_SESSION['user_id'])) {
     header('Location: ' . BASE_URL . '/app/' . $_SESSION['user_role'] . '/index.php');
     exit;
